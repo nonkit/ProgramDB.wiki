@@ -5,20 +5,20 @@ Version 0.4b
 ## Keywords
 These keywords are case insensitive.
 
-* **Version**
-* **Copyright**
-* **Repository**
-* **Challenge**
-* **Program ID**
-* **Last update**
-* **param**
-* **return**
+**Version**<br>
+**Copyright**<br>
+**Repository**<br>
+**Challenge**<br>
+**Program ID**<br>
+**Last update**<br>
+**param**<br>
+**return**
 
 ## Document Comment
 Document comments start with three single quotes.
 
 ## Sample Comments
-{{
+```
 ''' Program Database
 ''' Version 0.5b
 ''' Copyright © 2014-2015 Nonki Takahashi.  The MIT License.
@@ -34,44 +34,51 @@ Sub UnselectLine
   ''' param i - index of line array
   ''' return line[i](i) - "" if unselected
 EndSub
-}}
+```
 
 ## Sample Output
-----
+
+---
+
 # .\ProgramDB.sb
 | **Version** | 0.5b |
+| --- | --- |
 | **Copyright** | © 2014-2015 Nonki Takahashi.  The MIT License. |
 | **Repository** | [https://programdbsb.codeplex.com](https://programdbsb.codeplex.com) |
 | **Program ID** | [HMK932-1](http://smallbasic.com/program/?HMK932-1) |
 | **Last update** | 2015-12-14 |
-### Main
-#### Calls
+## Main
+### Calls
 * Compare()
 * UnselectLine()
 ## Subroutines Summary
 | **subroutine** | **description** |
+| --- | --- |
 | Compare() | |
 | UnselectLine() | |
 ## Subroutines Detail
 ### Compare()
 (description for Compare)
-#### Parameters
-: **text1**
-: (description) 
-: **text2**
-: (description)
-#### Returns
-: **eq**
-: "True" if text1 = text2
-***
+<dl>
+  <dt>Parameters</dt>
+  <dd><b>text1</b><br>(description)</dd>
+  <dd><b>text2</b><br>(description)</dd>
+
+  <dt>Returns</dt>
+  <dd><b>eq</b><br>"True" if text1 = text2</dd>
+</dl>
+
+---
+
 ### UnselectLine()
 (description for UnselectLine)
-#### Parameters
-: **lOp**
-: left operation "", "AND" or "OR"
-: **i**
-: index of line array
-#### Returns
-: **line[i]**
-: "" if unselected
-***
+<dl>
+  <dt>Parameters</dt>
+  <dd><b>lOp</b><br>left operation "", "AND" or "OR"</dd>
+  <dd><b>i</b><br>index of line array</dd>
+
+  <dt>Returns</dt>
+  <dd><b>line[i]</b><br>"" if unselected</dd>
+</dl>
+
+---
