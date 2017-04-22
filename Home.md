@@ -12,7 +12,7 @@ The current version is 0.5b (beta version).
 ***
 
 # See Also
-[Documentation](Documentation)
-[SBDoc](https://github.com/nonkit/SBDoc) - Small Basic Document Generator in GitHub
+* [Documentation](Documentation)
+* [SBDoc](https://github.com/nonkit/SBDoc) - Small Basic Document Generator in GitHub
 
 ***
