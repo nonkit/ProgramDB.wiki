@@ -41,12 +41,13 @@ EndSub
 ---
 
 # .\ProgramDB.sb
-| **Version** | 0.5b |
-| --- | --- |
-| **Copyright** | © 2014-2015 Nonki Takahashi.  The MIT License. |
-| **Repository** | [https://programdbsb.codeplex.com](https://programdbsb.codeplex.com) |
-| **Program ID** | [HMK932-1](http://smallbasic.com/program/?HMK932-1) |
-| **Last update** | 2015-12-14 |
+<table>
+  <tr><td><b>Version</b></td><td>0.5b</td></tr>
+  <tr><td><b>Copyright</b></td><td>© 2014-2015 Nonki Takahashi.  The MIT License.</td></tr>
+  <tr><td><b>Repository</b></td><td>[https://programdbsb.codeplex.com](https://programdbsb.codeplex.com)</td></tr>
+  <tr><td><b>Program ID</b></td><td>[HMK932-1](http://smallbasic.com/program/?HMK932-1)</td></tr>
+  <tr><td><b>Last update</b></td><td>2015-12-14</td></tr>
+</table>
 ## Main
 ### Calls
 * Compare()
