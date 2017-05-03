@@ -1,4 +1,10 @@
 # Ways To Find Program
+|Contents|
+|---|
+|[Using Program Finder](#Using-Program-Finder)|
+|[Using PowerShell Select-String Cmdlet](#Using-PowerShell-Select-String-Cmdlet)
+|&nbsp;[Find Program Name](#Find-Program-Name)|
+|&nbsp;[Find Text from Programs](#Find-Text-from-Programs)|
 
 ## Using Program Finder
 1. Run Program Folder Manager
@@ -17,13 +23,18 @@ ments\SmallBasic\Colors\Hex2Dec.sb(29):Sub Math_Dec2Hex
 Keyword?
 ```
 ## Using PowerShell Select-String Cmdlet
+### Find Program Name
 1. Run PowerShell
 ```
 Windows PowerShell
 Copyright (C) 2016 Microsoft Corporation. All rights reserved.
 
 PS C:\Users\Nonki> cd OneDrive\Documents\SmallBasic
-PS C:\Users\Nonki\OneDrive\Documents\SmallBasic> sls -path */*.sb math_dec2hex
+PS C:\Users\Nonki\OneDrive\Documents\SmallBasic> dir */*program*.s*b*
+```
+### Find Text from Programs
+```
+PS C:\Users\Nonki\OneDrive\Documents\SmallBasic> sls -path */*.sb,*/*.smallbasic math_dec2hex
 
 Colors\Hex2Dec.sb:10:  Math_Dec2Hex()
 Colors\Hex2Dec.sb:29:Sub Math_Dec2Hex
