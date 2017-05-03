@@ -31,6 +31,35 @@ Copyright (C) 2016 Microsoft Corporation. All rights reserved.
 
 PS C:\Users\Nonki> cd OneDrive\Documents\SmallBasic
 PS C:\Users\Nonki\OneDrive\Documents\SmallBasic> dir */*program*.s*b*
+
+
+    Directory: C:\Users\nonki\onedrive\documents\SmallBasic\ProgramDB
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+-a----       01/08/2016     16:34          13467 ProgramDB.sb
+-a----       08/04/2016     09:11           3664 ProgramFinder.sb
+-a----       22/04/2017     13:05          15548 ProgramScanner.sb
+
+
+    Directory: C:\Users\nonki\onedrive\documents\SmallBasic\ProgramDB0x
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+-a----       01/08/2016     16:34          13467 ProgramDB.sb
+-a----       23/04/2017     10:32           4173 ProgramFinder.sb
+-a----       27/03/2016     20:18          15548 ProgramScanner.sb
+
+
+    Directory: C:\Users\nonki\onedrive\documents\SmallBasic\Sample
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+-a----       27/07/2016     20:06            477 Program.sb
+-a----       27/07/2016     20:13            244 ProgramDirectory.sb
 ```
 ### Find Text from Programs
 ```
