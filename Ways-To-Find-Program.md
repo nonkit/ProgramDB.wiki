@@ -2,9 +2,9 @@
 |Contents|
 |---|
 |[Using Program Finder](#Using-Program-Finder)|
-|[Using PowerShell Select-String Cmdlet](#Using-PowerShell-Select-String-Cmdlet)
-|&nbsp;[Find Program Name](#Find-Program-Name)|
-|&nbsp;[Find Text from Programs](#Find-Text-from-Programs)|
+|[Using PowerShell](#Using-PowerShell)
+|&nbsp;[Find Program Name with Get-ChildItem Cmdlet](#Find-Program-Name-with-Get-ChildItem-Cmdlet)|
+|&nbsp;[Find Text from Programs with Select-String Cmdlet](#Find-Text-from-Programs-with-Select-String-Cmdlet)|
 
 ## Using Program Finder
 1. Run Program Folder Manager
@@ -22,8 +22,8 @@ ments\SmallBasic\Colors\Hex2Dec.sb(29):Sub Math_Dec2Hex
 ..............................................................................
 Keyword?
 ```
-## Using PowerShell Select-String Cmdlet
-### Find Program Name
+## Using PowerShell
+### Find Program Name with Get-ChildItem Cmdlet
 1. Run PowerShell
 ```
 Windows PowerShell
@@ -61,7 +61,7 @@ Mode                LastWriteTime         Length Name
 -a----       27/07/2016     20:06            477 Program.sb
 -a----       27/07/2016     20:13            244 ProgramDirectory.sb
 ```
-### Find Text from Programs
+### Find Text from Programs with Select-String Cmdlet
 ```
 PS C:\Users\Nonki\OneDrive\Documents\SmallBasic> sls -path */*.sb,*/*.smallbasic math_dec2hex
 
