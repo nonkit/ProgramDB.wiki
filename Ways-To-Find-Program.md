@@ -1,10 +1,10 @@
 # Ways To Find Program
 |Contents|
 |---|
-|[Using Program Finder](#Using-Program-Finder)|
-|[Using PowerShell](#Using-PowerShell)
-|&nbsp;[Find Program Name with Get-ChildItem Cmdlet](#Find-Program-Name-with-Get-ChildItem-Cmdlet)|
-|&nbsp;[Find Text from Programs with Select-String Cmdlet](#Find-Text-from-Programs-with-Select-String-Cmdlet)|
+|[Using Program Finder](#using-program-finder)|
+|[Using PowerShell](#using-powershell)
+|&nbsp;[Find Program Name with Get-ChildItem Cmdlet](#find-program-name-with-get-childitem-cmdlet)|
+|&nbsp;[Find Text from Programs with Select-String Cmdlet](#find-text-from-programs-with-select-string-cmdlet)|
 
 ## Using Program Finder
 1. Run Program Folder Manager
