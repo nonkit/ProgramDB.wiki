@@ -5,6 +5,7 @@
 # FOR DEVELOPMENT
 - [SBDoc Comment](SBDoc-Comment)
 - [LIKE (Transact-SQL)](https://msdn.microsoft.com/en-us/library/ms179859%28v=sql.120%29.aspx) (MSDN)
+- [Small Basic: Revision Control with GitHub](https://social.technet.microsoft.com/wiki/contents/articles/37846.small-basic-revision-control-with-github.aspx) (TechNet Wiki)
 
 # OTHER RESOURCES
 - [Small Basic: Sample Output of Program Database: Excel Workbook](https://gallery.technet.microsoft.com/Small-Basic-Sample-Output-0c1dbb02) (TechNet Gallery)
